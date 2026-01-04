@@ -3146,7 +3146,7 @@
         "@microsoft/vscode-azext-utils": "^0.3.6",
         "dayjs": "^1.10.4",
         "dockerfile-language-server-nodejs": "^0.9.0",
-        "dockerode": "^3.2.1",
+        "dockerode": "^4.0.9",
         "fs-extra": "^10.0.0",
         "glob": "^8.0.1",
         "gradle-to-js": "^2.0.1",
