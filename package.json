@@ -3157,7 +3157,7 @@
         "tar-stream": "^2.2.0",
         "vscode-languageclient": "^7.0.0",
         "vscode-nls": "^5.0.0",
-        "vscode-tas-client": "^0.1.22",
+        "vscode-tas-client": "^0.1.84",
         "xml2js": "^0.4.23"
     }
 }
